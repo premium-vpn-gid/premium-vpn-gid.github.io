@@ -1,1 +1,0 @@
-# premium-vpn-gid.github.io
